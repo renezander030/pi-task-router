@@ -1,0 +1,12 @@
+{
+  "name": "pi-task-router",
+  "version": "1.0.0",
+  "description": "Global Pi extension that auto-routes between models by task type (default / background / think-with-escalation / long-context / web-search) across any pi project.",
+  "private": true,
+  "pi": {
+    "extensions": ["./src/index.ts"]
+  },
+  "dependencies": {
+    "chalk": "^5.3.0"
+  }
+}
